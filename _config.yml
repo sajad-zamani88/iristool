@@ -1,2 +1,6 @@
-# غیرفعال کردن Jekyll pretty permalinks
+# غیرفعال کردن pretty permalinks
 permalink: /:path/:basename:output_ext
+
+# غیرفعال کردن Jekyll processing
+exclude:
+  - .nojekyll
